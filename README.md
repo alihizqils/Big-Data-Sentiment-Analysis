@@ -1,7 +1,5 @@
-Tentu, ini adalah format *Markdown* utuhnya. Anda bisa langsung menekan tombol *Copy* (salin) pada pojok kanan atas blok kode di bawah ini, lalu menempelkannya (*paste*) ke dalam file `README.md` Anda.
-
 ```markdown
-# 📊 Analisis Sentimen Big Data: Amazon Electronics
+# Analisis Sentimen Big Data: Amazon Electronics
 
 Proyek ini bertujuan untuk mengolah dan menganalisis sentimen dari ulasan pelanggan di Amazon Electronics. Karena ukuran datanya sangat besar (Big Data), kita menggunakan **Apache Spark (PySpark)** agar proses pengolahan data berjalan lebih cepat dan efisien.
 
@@ -12,13 +10,13 @@ Sistem kecerdasan buatan (Machine Learning) dalam proyek ini menggunakan algorit
 
 ---
 
-## 💾 Tautan Dataset Asli
+## Tautan Dataset Asli
 Unduh dataset `Electronics.json` secara gratis melalui tautan Kaggle berikut:
-👉 [Amazon Review Dataset (Kaggle)](https://www.kaggle.com/datasets/shengleiliu/amazon-review-dataset?resource=download)
+ [Amazon Review Dataset (Kaggle)](https://www.kaggle.com/datasets/shengleiliu/amazon-review-dataset?resource=download)
 
 ---
 
-## 🛠️ Persiapan Awal (Prasyarat)
+## Persiapan Awal (Prasyarat)
 Jika Anda ingin menjalankan proyek ini di komputer lokal, pastikan Anda telah menginstal pustaka Python berikut. Buka terminal atau *command prompt* dan ketik:
 
 ```bash
@@ -28,7 +26,7 @@ pip install pyspark pandas matplotlib seaborn jupyter
 
 ---
 
-## 🚀 Cara Menjalankan Program (Pilih Salah Satu Opsi)
+## Cara Menjalankan Program (Pilih Salah Satu Opsi)
 
 Proyek ini sangat fleksibel dan menyediakan tiga cara untuk menjalankannya. Silakan pilih opsi yang paling sesuai dengan kebutuhan Anda:
 
@@ -92,13 +90,9 @@ Proyek_Big_Data/
 
 ```
 
-```
-
-```
-
 Dibuat sebagai Final Project Big Data & AI
 Tim Pengembang:
-Dhafin Rakhaputra Bernadian - 1301220476
-Muhammad Giri Shaleh – 1301223329
-Jason Emmanuel – 103012300115
-Ali Hizqil Syauqani - 103012300036
+- Dhafin Rakhaputra Bernadian - 1301220476
+- Muhammad Giri Shaleh – 1301223329
+- Jason Emmanuel – 103012300115
+- Ali Hizqil Syauqani - 103012300036
