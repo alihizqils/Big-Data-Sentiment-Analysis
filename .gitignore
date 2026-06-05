@@ -1,0 +1,12 @@
+# Mengabaikan semua dataset besar agar tidak ter-push ke GitHub
+Electronics.json
+*.json
+data/
+
+# Mengabaikan folder cache dari Python atau Jupyter Notebook
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Mengabaikan file sistem (opsional tapi disarankan)
+.DS_Store
